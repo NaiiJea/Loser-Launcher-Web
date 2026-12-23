@@ -1,18 +1,19 @@
 # Loser-Launcher Website
 
-Minimalist static one-page website for **Loser-Launcher**, built with pure HTML, CSS, and a few lines of vanilla JavaScript. No frameworks, no external trackers, and no ads.
+Minimalist static one-page showcase for **Loser-Launcher**, built with pure HTML, CSS, and minimal vanilla JavaScript. No frameworks, no external trackers, and no ads.
 
-## Custom Hero Banner
+## Custom Visual Assets
 
-Place your custom 3D voxel key art at:
+Place your images inside `assets/`:
 
-```text
-assets/hero-banner.jpg
-```
+1. **Hero Banner** — `assets/hero-banner.jpg`
+   - Recommended aspect ratio: `16:9` (e.g., `1920x1080`).
+   - Blends naturally into the dark page background beneath the hero headline and buttons.
+   - Falls back gracefully if missing.
 
-- Recommended aspect ratio: `16:9` (e.g., `1920x1080`).
-- Once added, it automatically fades in behind the hero's dark gradient overlay.
-- Before the image is present, the page gracefully falls back to a calm dark textured backdrop without showing a broken image icon.
+2. **Launcher Screenshot** — `assets/launcher-preview.png`
+   - Shown inside the overlapping desktop app window showcase below the hero.
+   - When this file is missing, the page automatically displays a clean built-in CSS launcher mockup instead.
 
 ## Enable GitHub Pages
 
