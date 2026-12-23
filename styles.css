@@ -38,7 +38,7 @@ body {
   margin: 0;
   min-height: 100vh;
   background-color: var(--bg);
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 a {
@@ -570,10 +570,23 @@ a {
 .features {
   position: relative;
   padding-block: clamp(3rem, 7vw, 5rem);
+}
+
+.features::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
   background-image: radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px);
   background-size: 24px 24px;
   -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
   mask-image: linear-gradient(to bottom, transparent 0%, #000 10%, #000 90%, transparent 100%);
+}
+
+.features > .container {
+  position: relative;
+  z-index: 1;
 }
 
 .section-head {
@@ -692,6 +705,7 @@ a {
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 4px;
   padding: 0.08em 0.36em;
+  white-space: nowrap;
 }
 
 .cmd-bar {
@@ -903,14 +917,14 @@ a {
   color: var(--text);
 }
 
-/* Scroll Reveal */
-.reveal {
+/* Scroll Reveal (progressive enhancement via .js-reveal) */
+.js-reveal .reveal {
   opacity: 0;
   transform: translateY(14px);
-  transition: opacity 520ms ease, transform 520ms ease;
+  transition: opacity 480ms ease, transform 480ms ease;
 }
 
-.reveal.is-visible {
+.js-reveal .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -981,11 +995,11 @@ a {
   .nav__links a,
   .nav__github,
   .footer__links a,
-  .reveal {
+  .js-reveal .reveal {
     transition: none;
   }
 
-  .reveal {
+  .js-reveal .reveal {
     opacity: 1;
     transform: none;
   }
