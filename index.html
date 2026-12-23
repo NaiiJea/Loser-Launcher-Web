@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Minimalist Minecraft Java Launcher. No ads, no bloat, GPL-3.0-only.">
+  <title>Loser-Launcher</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d0f12'/%3E%3Cpath d='M16 6l9 5v10l-9 5-9-5V11z' fill='none' stroke='%2376a98f' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M7 11l9 5 9-5M16 16v10' fill='none' stroke='%2376a98f' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <img class="hero__bg" src="assets/hero-banner.jpg" alt="" aria-hidden="true">
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__inner container">
+      <h1 class="hero__title">Loser-Launcher</h1>
+      <p class="hero__subtitle">Minimalist Minecraft Java Launcher. No ads, no bloat, GPL-3.0-only.</p>
+      <div class="hero__actions">
+        <a
+          class="btn btn--primary"
+          href="https://github.com/NaiiJea/Loser-Launcher/releases/latest"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Download v1.0.0</a>
+        <a
+          class="btn btn--secondary"
+          href="https://github.com/NaiiJea/Loser-Launcher"
+          target="_blank"
+          rel="noopener noreferrer"
+        >View Source on GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="features container" aria-label="Features">
+      <div class="features__grid">
+        <article class="card">
+          <div class="card__header">
+            <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="4 17 10 11 4 5"></polyline>
+              <line x1="12" y1="19" x2="20" y2="19"></line>
+            </svg>
+            <h2 class="card__title">Launcher as Main Menu</h2>
+          </div>
+          <p class="card__text">
+            Built-in Quick-Connect (<code>--server</code> / <code>--quickPlayMultiplayer</code>) to jump straight into your server.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card__header">
+            <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+            <h2 class="card__title">One-Click Performance Preset</h2>
+          </div>
+          <p class="card__text">
+            Recommended Fabric/performance setup ready without manual mod hunting.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card__header">
+            <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+            </svg>
+            <h2 class="card__title">Built-in Diagnostics &amp; Cleanup</h2>
+          </div>
+          <p class="card__text">
+            Crash hints, redacted Debug Info copy, and safe cache/log cleanup that leaves saves untouched.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card__header">
+            <svg class="card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <h2 class="card__title">Privacy-First Discord RPC</h2>
+          </div>
+          <p class="card__text">
+            Optional 3-state presence (Off / Minimal / Detailed) that keeps server IPs private by default.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+      <p class="footer__note">Solo project under GPL-3.0-only.</p>
+      <nav class="footer__links" aria-label="Footer links">
+        <a href="https://github.com/NaiiJea/Loser-Launcher/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Privacy</a>
+        <a href="https://github.com/NaiiJea/Loser-Launcher/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
+        <a href="https://github.com/NaiiJea/Loser-Launcher/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
