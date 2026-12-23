@@ -12,22 +12,20 @@
     }
   }
 
-  // 2. Launcher preview screenshot graceful load / fallback to CSS mockup
-  const windowBody = document.querySelector(".window__body");
-  const windowImg = document.querySelector(".window__img");
-  if (windowBody && windowImg) {
-    const showScreenshot = () => windowBody.classList.add("has-screenshot");
-    if (windowImg.complete && windowImg.naturalWidth > 0) {
-      showScreenshot();
+  // 2. Launcher preview screenshot graceful load / fallback
+  const showcaseFrame = document.querySelector(".showcase__frame");
+  const showcaseImg = document.querySelector(".showcase__img");
+  if (showcaseFrame && showcaseImg) {
+    if (showcaseImg.complete && showcaseImg.naturalWidth === 0) {
+      showcaseFrame.classList.add("is-fallback");
     } else {
-      windowImg.addEventListener("load", showScreenshot);
-      windowImg.addEventListener("error", () => {
-        windowImg.hidden = true;
+      showcaseImg.addEventListener("error", () => {
+        showcaseFrame.classList.add("is-fallback");
       });
     }
   }
 
-  // 3. Lightweight scroll-reveal (respecting prefers-reduced-motion)
+  // 3. Lightweight progressive scroll-reveal (respecting prefers-reduced-motion)
   const revealItems = document.querySelectorAll(".reveal");
   if (!revealItems.length) return;
 

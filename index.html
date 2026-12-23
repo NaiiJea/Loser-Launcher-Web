@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <meta name="description" content="Minimalist Minecraft Java Launcher. No ads, no bloat, GPL-3.0-only.">
   <title>Loser-Launcher</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0d11'/%3E%3Cpath d='M16 6l9 5v10l-9 5-9-5V11z' fill='none' stroke='%2376a98f' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M7 11l9 5 9-5M16 16v10' fill='none' stroke='%2376a98f' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="icon" type="image/png" href="assets/loser-launcher-logo.png">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
@@ -14,16 +14,14 @@
   <nav class="nav" aria-label="Primary">
     <div class="nav__inner container">
       <a class="nav__brand" href="#">
-        <svg class="nav__logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path>
-          <path d="M4 7.5L12 12l8-4.5M12 12v9"></path>
-        </svg>
+        <img class="nav__logo" src="assets/loser-launcher-logo.png" alt="Loser-Launcher logo">
         <span>Loser-Launcher</span>
       </a>
 
       <div class="nav__links">
-        <a href="#features">Features</a>
         <a href="#preview">Preview</a>
+        <a href="#features">Features</a>
+        <a href="#specs">Specs</a>
         <a href="#download">Download</a>
       </div>
 
@@ -51,7 +49,7 @@
     <div class="hero__inner container">
       <p class="badge">
         <span class="badge__dot" aria-hidden="true"></span>
-        <span>v1.0.0 Stable &middot; Open Source GPL-3.0-only</span>
+        <span>v1.0.0 Stable &middot; GPL-3.0-only</span>
       </p>
       <h1 class="hero__title">Loser-Launcher</h1>
       <p class="hero__subtitle">Minimalist Minecraft Java Launcher. No ads, no bloat, GPL-3.0-only.</p>
@@ -87,88 +85,19 @@
 
   <main>
     <section id="preview" class="showcase container reveal" aria-label="Launcher preview">
-      <div class="window">
-        <div class="window__bar">
-          <div class="window__title">
-            <svg class="window__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path>
-              <path d="M4 7.5L12 12l8-4.5M12 12v9"></path>
-            </svg>
-            <span>Loser-Launcher v1.0.0</span>
+      <div class="showcase__glow" aria-hidden="true"></div>
+      <div class="showcase__frame">
+        <img
+          class="showcase__img"
+          src="assets/launcher-preview.jpg"
+          alt="Loser-Launcher home screen showing profile selector, Quick-Connect, and Play controls"
+        >
+        <div class="showcase__fallback" aria-hidden="true">
+          <div class="showcase__fallback-top">
+            <img class="showcase__fallback-logo" src="assets/loser-launcher-logo.png" alt="">
+            <span>LOSER-LAUNCHER</span>
           </div>
-          <div class="window__controls" aria-hidden="true">
-            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2">
-              <line x1="2" y1="6" x2="10" y2="6"></line>
-            </svg>
-            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2">
-              <rect x="2.2" y="2.2" width="7.6" height="7.6" rx="1"></rect>
-            </svg>
-            <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2">
-              <line x1="2.5" y1="2.5" x2="9.5" y2="9.5"></line>
-              <line x1="9.5" y1="2.5" x2="2.5" y2="9.5"></line>
-            </svg>
-          </div>
-        </div>
-
-        <div class="window__body">
-          <img
-            class="window__img"
-            src="assets/launcher-preview.png"
-            alt="Loser-Launcher desktop interface preview"
-          >
-          <div class="window__mockup" aria-hidden="true">
-            <aside class="mock__sidebar">
-              <div class="mock__group">
-                <div class="mock__label">Profile</div>
-                <div class="mock__item mock__item--active">
-                  <span class="mock__dot"></span>
-                  <span>Fabric 1.21 &middot; Perf</span>
-                </div>
-                <div class="mock__item">Quick-Connect</div>
-                <div class="mock__item">Diagnostics</div>
-              </div>
-              <div class="mock__sidebar-foot">
-                <span class="mock__meta-label">Discord RPC</span>
-                <span class="mock__meta-value">Minimal &middot; IP Hidden</span>
-              </div>
-            </aside>
-
-            <div class="mock__main">
-              <div class="mock__header">
-                <div>
-                  <div class="mock__eyebrow">READY TO LAUNCH</div>
-                  <div class="mock__heading">Fabric 1.21.4</div>
-                </div>
-                <span class="mock__status">
-                  <span class="mock__dot"></span>
-                  Performance Preset Ready
-                </span>
-              </div>
-
-              <div class="mock__panels">
-                <div class="mock__panel">
-                  <span class="mock__label">Quick-Connect Target</span>
-                  <div class="mock__code">--quickPlayMultiplayer play.server.net</div>
-                </div>
-                <div class="mock__panel mock__panel--row">
-                  <div>
-                    <span class="mock__label">Cleanup Scope</span>
-                    <div class="mock__value">Logs &amp; cache only</div>
-                  </div>
-                  <span class="mock__chip">Saves untouched</span>
-                </div>
-              </div>
-
-              <div class="mock__footer">
-                <div class="mock__checks">
-                  <span>No ads</span>
-                  <span>&middot;</span>
-                  <span>No telemetry</span>
-                </div>
-                <div class="mock__launch">Launch &amp; Connect</div>
-              </div>
-            </div>
-          </div>
+          <p class="showcase__fallback-text">Preview unavailable</p>
         </div>
       </div>
     </section>
@@ -176,8 +105,10 @@
     <section id="features" class="features" aria-labelledby="features-heading">
       <div class="container">
         <div class="section-head reveal">
-          <p class="eyebrow">Built for Speed &amp; Privacy</p>
-          <h2 id="features-heading" class="section-title">Everything you need. Nothing you don't.</h2>
+          <p class="eyebrow">Designed for Focus</p>
+          <h2 id="features-heading" class="section-title">
+            <span>Built for speed.</span> <strong>Zero bloat.</strong>
+          </h2>
         </div>
 
         <div class="bento">
@@ -264,7 +195,7 @@
       </div>
     </section>
 
-    <section class="specs container reveal" aria-label="Specifications">
+    <section id="specs" class="specs container reveal" aria-label="Specifications">
       <div class="specs__grid">
         <div class="specs__item">
           <svg class="specs__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -307,28 +238,39 @@
     <section id="download" class="cta container reveal" aria-labelledby="cta-heading">
       <div class="cta__card">
         <div class="cta__glow" aria-hidden="true"></div>
-        <h2 id="cta-heading" class="cta__title">Ready to launch?</h2>
-        <p class="cta__text">Free, open-source, and lightweight for Windows.</p>
-        <div class="cta__actions">
-          <a
-            class="btn btn--primary btn--lg"
-            href="https://github.com/NaiiJea/Loser-Launcher/releases/latest"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            <span>Download v1.0.0</span>
-          </a>
-          <a
-            class="btn btn--glass btn--lg"
-            href="https://github.com/NaiiJea/Loser-Launcher"
-            target="_blank"
-            rel="noopener noreferrer"
-          >View Source on GitHub</a>
+        <div class="cta__content">
+          <h2 id="cta-heading" class="cta__title">Ready to launch?</h2>
+          <p class="cta__text">Free, open-source, and lightweight for Windows.</p>
+          <div class="cta__actions">
+            <a
+              class="btn btn--primary btn--lg"
+              href="https://github.com/NaiiJea/Loser-Launcher/releases/latest"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download v1.0.0</span>
+            </a>
+            <a
+              class="btn btn--glass btn--lg"
+              href="https://github.com/NaiiJea/Loser-Launcher"
+              target="_blank"
+              rel="noopener noreferrer"
+            >View Source on GitHub</a>
+          </div>
+        </div>
+
+        <div class="cta__spec" aria-hidden="true">
+          <div class="cta__spec-bar">loser-launcher.toml</div>
+          <pre class="cta__spec-code"><code><span class="tok-key">version</span>    = <span class="tok-val">"1.0.0"</span>
+<span class="tok-key">platform</span>   = <span class="tok-val">"windows-x64"</span>
+<span class="tok-key">license</span>    = <span class="tok-val">"GPL-3.0-only"</span>
+<span class="tok-key">telemetry</span>  = <span class="tok-val">false</span>
+<span class="tok-key">quick_play</span> = <span class="tok-val">true</span></code></pre>
         </div>
       </div>
     </section>
@@ -336,11 +278,18 @@
 
   <footer class="footer">
     <div class="footer__inner container">
-      <p class="footer__note">Solo project under GPL-3.0-only.</p>
+      <div class="footer__brand">
+        <div class="footer__lockup">
+          <img class="footer__mark" src="assets/loserworks-mark.png" alt="">
+          <img class="footer__wordmark" src="assets/loserworks-wordmark.png" alt="Loserworks">
+        </div>
+        <p class="footer__note">Solo project under GPL-3.0-only.</p>
+      </div>
       <nav class="footer__links" aria-label="Footer links">
         <a href="https://github.com/NaiiJea/Loser-Launcher/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Privacy</a>
         <a href="https://github.com/NaiiJea/Loser-Launcher/blob/main/SECURITY.md" target="_blank" rel="noopener noreferrer">Security</a>
         <a href="https://github.com/NaiiJea/Loser-Launcher/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="https://github.com/NaiiJea/Loser-Launcher" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
     </div>
   </footer>
